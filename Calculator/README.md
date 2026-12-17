@@ -1,24 +1,24 @@
-# Simple Calculator in C
+# 🧮 Simple Calculator in C
 
 A menu-driven command-line calculator written in C that performs basic and scientific arithmetic operations with built-in error handling for invalid inputs and division by zero.
 
-## Features
+## ✨ Features
 
-- **Addition (`+`)**: Adds two numbers.
-- **Subtraction (`-`)**: Subtracts the second number from the first.
-- **Multiplication (`*`)**: Multiplies two numbers.
-- **Division (`/`)**: Divides two numbers with zero-divisor validation.
-- **Modulus (`%`)**: Computes the remainder of integer division with zero-divisor validation.
-- **Power (`^`)**: Raises a base number to an exponent using `<math.h>`.
-- **Continuous Loop**: Runs repeatedly until the user selects the **Exit** option.
+- ➕ **Addition (`+`)**: Adds two numbers.
+- ➖ **Subtraction (`-`)**: Subtracts the second number from the first.
+- ✖️ **Multiplication (`*`)**: Multiplies two numbers.
+- ➗ **Division (`/`)**: Divides two numbers with zero-divisor validation.
+- 🔢 **Modulus (`%`)**: Computes the remainder of integer division with zero-divisor validation.
+- ⚡ **Power (`^`)**: Raises a base number to an exponent using `<math.h>`.
+- 🔄 **Continuous Loop**: Runs repeatedly until the user selects the **Exit** option.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - **Language**: C
 - **Standard Libraries**: `<stdio.h>`, `<math.h>`
 - **Compiler**: GCC
 
-## How to Compile and Run
+## 🚀 How to Compile and Run
 
 1. Open your terminal and navigate to the `Calculator` directory:
    ```bash
@@ -36,7 +36,7 @@ A menu-driven command-line calculator written in C that performs basic and scien
    ./calculator
    ```
 
-## Example Usage
+## 💻 Example Usage
 
 ```text
 ------------------------------
@@ -55,8 +55,10 @@ Enter second number: 7.5
 Result of operation is: 20.00
 ```
 
-## Error Handling
+## 🛡️ Error Handling
 
-- **Invalid Menu Choice**: Displays an error message if a number outside `1–7` is entered and reloads the menu.
+- ⚠️ **Invalid Menu Choice**: Displays an error message if a number outside `1–7` is entered and reloads the menu.
+- 🚫 **Division / Modulus by Zero**: Checks if the second operand is `0` and returns `NAN` (Not-a-Number) with an error message instead of crashing.
+
 - **Division / Modulus by Zero**: Checks if the second operand is `0` and returns `NAN` (Not-a-Number) with an error message instead of crashing.
 
